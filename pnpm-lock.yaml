@@ -96,8 +96,8 @@ importers:
         specifier: ^0.8.4
         version: 0.8.4
       html-to-image:
-        specifier: ^1.11.13
-        version: 1.11.13
+        specifier: ^2.3.69
+        version: 2.3.69
       leaflet:
         specifier: ^1.9.4
         version: 1.9.4
@@ -820,8 +820,8 @@ packages:
     engines: {node: ^8.16.0 || ^10.6.0 || >=11.0.0}
     os: [darwin]
 
-  html-to-image@1.11.13:
-    resolution: {integrity: sha512-cuOPoI7WApyhBElTTb9oqsawRvZ0rHhaHwghRLlTuffoD1B2aDemlCruLeZrUIIdvG7gs9xeELEPm6PhuASqrg==}
+  html-to-image@2.3.69:
+    resolution: {integrity: sha512-ku1kzWA/GmKV+hOYVpf3sDDEFOpjJevwOVMUmYWvzLZq8JQohFKPmNEDS6F/DMOaXBjBx8WM4tYEZYLmBPF+KQ==}
 
   ip-address@10.7.7:
     resolution: {integrity: sha512-He15rAs4jip5AEAz7XM9L+S6Y8LBMIDj6YewbYuJfmDnOCKWb+3TLOGnHFBTAIW7wpm5ohtZ+Xyo5PEaG+O2vQ==}
@@ -1899,7 +1899,7 @@ snapshots:
   fsevents@2.3.3:
     optional: true
 
-  html-to-image@1.11.13: {}
+  html-to-image@2.3.69: {}
 
   ip-address@10.7.7: {}
 
