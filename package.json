@@ -19,7 +19,7 @@
     "db:down": "docker compose down"
   },
   "devDependencies": {
-    "typescript": "^7.0.2",
+    "typescript": "^7.1.2",
     "vitest": "^5.1.2"
   },
   "packageManager": "pnpm@9.15.0"
